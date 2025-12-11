@@ -13,6 +13,13 @@ export const formatPercentage = (value) => {
   }).format(value / 100)
 }
 
+export const formatVolume = (value) => {
+  return new Intl.NumberFormat('en-US', {
+    notation: 'compact',
+    compactDisplay: 'short',
+  }).format(value)
+}
+
 export const formatDateTime = (dateString) => {
   return new Intl.DateTimeFormat('en-US', {
     month: 'short',
