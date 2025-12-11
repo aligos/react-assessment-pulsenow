@@ -12,3 +12,12 @@ export const formatPercentage = (value) => {
     maximumFractionDigits: 2,
   }).format(value / 100)
 }
+
+export const formatDateTime = (dateString) => {
+  return new Intl.DateTimeFormat('en-US', {
+    month: 'short',
+    day: 'numeric',
+    hour: 'numeric',
+    minute: 'numeric',
+  }).format(new Date(dateString))
+}
