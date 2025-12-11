@@ -1,5 +1,6 @@
 // Dashboard Page - TO BE IMPLEMENTED BY CANDIDATE
 // This is a basic placeholder structure
+import ActiveAlertsSummary from '../components/dashboard/ActiveAlertsSummary'
 import PortfolioSummaryCard from '../components/dashboard/PortfolioSummaryCard'
 import RecentNewsFeed from '../components/dashboard/RecentNewsFeed'
 import TopGainersAndLosers from '../components/dashboard/TopGainersAndLosers'
@@ -11,6 +12,7 @@ const Dashboard = () => {
       <PortfolioSummaryCard />
       <TopGainersAndLosers />
       <RecentNewsFeed />
+      <ActiveAlertsSummary />
     </div>
   )
 }
