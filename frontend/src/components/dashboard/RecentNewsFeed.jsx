@@ -2,6 +2,7 @@ import { useQuery } from '@tanstack/react-query'
 import { getDashboard } from '../../services/api'
 import { formatDateTime } from '../../utils/formatters'
 import cx from '../../utils/cx'
+import { NEWS_CATEGORY_COLORS } from '../../utils/constants'
 
 const NewsItem = ({ item }) => (
   <div
@@ -11,10 +12,7 @@ const NewsItem = ({ item }) => (
     <span
       className={cx(
         'inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium capitalize',
-        item.category === 'technology' && 'bg-blue-100 text-blue-800',
-        item.category === 'macro' && 'bg-green-100 text-green-800',
-        item.category === 'crypto' && 'bg-yellow-100 text-yellow-800',
-        item.category === 'market' && 'bg-cyan-100 text-cyan-800'
+        NEWS_CATEGORY_COLORS[item.category] || NEWS_CATEGORY_COLORS.default
       )}
     >
       {item.category}
